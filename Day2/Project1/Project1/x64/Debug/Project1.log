@@ -1,0 +1,3 @@
+﻿  mytest.cpp
+C:\Vscode\Day2\Project1\mytest.cpp(41,5): error C3861: 'GetData': 식별자를 찾을 수 없습니다.
+C:\Vscode\Day2\Project1\mytest.cpp(42,5): error C3861: 'SetData': 식별자를 찾을 수 없습니다.
